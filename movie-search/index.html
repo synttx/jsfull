@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Пошук Фільмів - JS Homework</title>
+  <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Пошук Фільмів (OMDB API)</h1>
+      <div class="nav-menu">
+        <a href="../index.html" class="nav-link" id="nav-home">Головна</a>
+        <a href="../register-form/index.html" class="nav-link" id="nav-register">Реєстрація</a>
+        <a href="../giphy-search/index.html" class="nav-link" id="nav-giphy">Giphy Пошук</a>
+        <a href="index.html" class="nav-link active" id="nav-movies">Movie Пошук</a>
+      </div>
+    </header>
+
+    <div class="card search-card">
+      <form id="movieForm" class="search-form">
+        <div class="form-inputs">
+          <input type="text" id="movieInput" placeholder="Введіть назву фільму..." required>
+          <select id="typeSelect">
+            <option value="">Усі типи</option>
+            <option value="movie">Movie</option>
+            <option value="series">Series</option>
+            <option value="episode">Episode</option>
+          </select>
+        </div>
+        <button type="submit" class="search-btn" id="searchBtn">Search</button>
+      </form>
+    </div>
+
+    <div class="status-message" id="statusMessage"></div>
+
+    <div id="resultsContainer">
+      <div class="movie-list" id="movieList"></div>
+      <div class="pagination" id="pagination"></div>
+    </div>
+
+    <div class="card details-card" id="detailsCard">
+      <button class="close-details-btn" id="closeDetailsBtn">&times;</button>
+      <div id="detailsContent"></div>
+    </div>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>

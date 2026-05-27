@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JS Homework Hub</title>
+  <link rel="stylesheet" href="css/common.css">
+  <style>
+    .hub-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+    .hub-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+    }
+    .hub-card h2 {
+      margin-bottom: 12px;
+      font-size: 1.4rem;
+    }
+    .hub-card p {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      margin-bottom: 20px;
+      flex-grow: 1;
+    }
+    .hub-btn {
+      display: inline-block;
+      text-align: center;
+      text-decoration: none;
+      color: #ffffff;
+      background-color: var(--accent-color);
+      padding: 10px 16px;
+      border-radius: var(--radius);
+      font-weight: 500;
+      transition: var(--transition);
+    }
+    .hub-btn:hover {
+      background-color: var(--accent-hover);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>JS Homework Hub</h1>
+      <p>Оберіть одне з виконаних домашніх завдань нижче</p>
+    </header>
+
+    <div class="hub-grid">
+      <div class="card hub-card" id="card-register">
+        <div>
+          <h2>1. Форма Реєстрації</h2>
+          <p>Форма для реєстрації користувача з перевіркою коректності введення даних (валідацією) на стороні клієнта.</p>
+        </div>
+        <a href="register-form/index.html" class="hub-btn" id="btn-to-register">Відкрити форму</a>
+      </div>
+
+      <div class="card hub-card" id="card-giphy">
+        <div>
+          <h2>2. Пошук GIFs (Promise)</h2>
+          <p>Пошук анімованих картинок за допомогою Giphy API. Демонстрація роботи з асинхронними Promise запитами.</p>
+        </div>
+        <a href="giphy-search/index.html" class="hub-btn" id="btn-to-giphy">Відкрити пошук GIFs</a>
+      </div>
+
+      <div class="card hub-card" id="card-movies">
+        <div>
+          <h2>3. Пошук Фільмів (OMDB)</h2>
+          <p>Пошук фільмів за допомогою OMDB API з підтримкою фільтрації за типом, AJAX-пагінацією та переглядом деталей.</p>
+        </div>
+        <a href="movie-search/index.html" class="hub-btn" id="btn-to-movies">Відкрити пошук фільмів</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
